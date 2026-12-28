@@ -7,6 +7,7 @@
 latch ejecuta programas interactivos en una terminal que sigue abierta entre comandos.<br>
 Tu agente escribe, espera y lee. Vos podés entrar cuando te necesita.
 
+[![CI](https://img.shields.io/github/actions/workflow/status/alejandro-meza/latch/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/alejandro-meza/latch/actions/workflows/ci.yml)
 ![Versión 0.7.2](https://img.shields.io/badge/versi%C3%B3n-0.7.2-7c3aed?style=flat-square)
 ![Plataforma: Linux x86-64](https://img.shields.io/badge/plataforma-linux%20x86--64-7c3aed?style=flat-square&logo=linux&logoColor=white)
 ![Hecho en Rust](https://img.shields.io/badge/hecho%20en-rust-7c3aed?style=flat-square&logo=rust&logoColor=white)

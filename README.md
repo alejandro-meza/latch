@@ -7,6 +7,7 @@
 latch runs interactive programs in a terminal that stays open between commands.<br>
 Your agent types, waits and reads. You can join when it needs you.
 
+[![CI](https://img.shields.io/github/actions/workflow/status/alejandro-meza/latch/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/alejandro-meza/latch/actions/workflows/ci.yml)
 ![Version 0.7.2](https://img.shields.io/badge/version-0.7.2-7c3aed?style=flat-square)
 ![Platform: Linux x86-64](https://img.shields.io/badge/platform-linux%20x86--64-7c3aed?style=flat-square&logo=linux&logoColor=white)
 ![Built with Rust](https://img.shields.io/badge/built%20with-rust-7c3aed?style=flat-square&logo=rust&logoColor=white)
