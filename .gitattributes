@@ -1,0 +1,5 @@
+# The tests are in Python and the program is in Rust. Leave the tests out of
+# the language statistics on GitHub.
+rust/acceptance/**/*.py linguist-detectable=false
+rust/pilot/**/*.py linguist-detectable=false
+rust/packaging/**/*.py linguist-detectable=false
