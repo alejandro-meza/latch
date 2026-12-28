@@ -1,0 +1,124 @@
+[
+  {
+    "host": "claude",
+    "version": "2.1.348 (Claude Code)",
+    "evidence": "discovery",
+    "detail": "The Claude SDK stream listed all seven tools from the explicitly loaded project profile.",
+    "protocols": [
+      "2025-11-25"
+    ],
+    "discovery": true,
+    "tool_responses": 0,
+    "removal": "restored"
+  },
+  {
+    "host": "codex",
+    "version": "codex-cli 0.177.4",
+    "evidence": "calls",
+    "detail": "All seven tools, permission checks and disconnect cleanup passed.",
+    "protocols": [
+      "2025-06-18"
+    ],
+    "discovery": true,
+    "tool_responses": 16,
+    "removal": "restored"
+  },
+  {
+    "host": "kimi",
+    "version": "2.10.1",
+    "evidence": "discovery",
+    "detail": "The Kimi Code ACP session discovered all seven tools using a loopback provider fixture.",
+    "protocols": [
+      "2025-11-25"
+    ],
+    "discovery": true,
+    "tool_responses": 0,
+    "removal": "restored"
+  },
+  {
+    "host": "kilo",
+    "version": "7.8.40",
+    "evidence": "discovery",
+    "detail": "Kilo MCP list connected and enumerated all seven tools. The CLI exposes no direct tool call.",
+    "protocols": [
+      "2025-11-25"
+    ],
+    "discovery": true,
+    "tool_responses": 0,
+    "removal": "restored"
+  },
+  {
+    "host": "opencode",
+    "version": "opencode v2.4.5",
+    "evidence": "discovery",
+    "detail": "OpenCode loaded the configured server and enumerated all seven tools on ACP session startup. ACP exposes no direct tool call.",
+    "protocols": [
+      "2025-11-25"
+    ],
+    "discovery": true,
+    "tool_responses": 0,
+    "removal": "restored"
+  },
+  {
+    "host": "cline",
+    "version": "3.0.76",
+    "evidence": "calls",
+    "detail": "The installed Cline SDK's public MCP manager loaded the generated profile and exercised all seven tools, including permission checks and PTY cleanup. The CLI's ACP session requires authentication.",
+    "protocols": [
+      "2024-11-05"
+    ],
+    "discovery": true,
+    "tool_responses": 16,
+    "removal": "restored"
+  },
+  {
+    "host": "goose",
+    "version": "1.62.0",
+    "evidence": "calls",
+    "detail": "Goose ACP exercised all seven tools and cleaned up after disconnect. Goose rejected the approval form and Latch refused to launch.",
+    "permissions": "passed",
+    "disconnect_cleanup": "passed",
+    "protocols": [
+      "2025-11-25"
+    ],
+    "discovery": true,
+    "tool_responses": 16,
+    "removal": "restored"
+  },
+  {
+    "host": "pi",
+    "version": "Pi 1.10.0",
+    "evidence": "calls",
+    "detail": "All seven tools, permission checks and disconnect cleanup passed.",
+    "protocols": [
+      "2025-11-25"
+    ],
+    "discovery": true,
+    "tool_responses": 16,
+    "removal": "restored"
+  },
+  {
+    "host": "lumo",
+    "version": "lumo 0.6.4",
+    "evidence": "calls",
+    "detail": "The built-in offline mock drove all seven tools through Lumo ACP with per-call host approval. Latch rejected the protected program and cleaned up the live PTY on disconnect.",
+    "protocols": [
+      "2025-11-25"
+    ],
+    "discovery": true,
+    "tool_responses": 16,
+    "removal": "restored"
+  },
+  {
+    "host": "agy",
+    "version": "agy 1.5.31",
+    "evidence": "discovery",
+    "detail": "Antigravity's ACP runtime received all seven native tools through its MCP fallback to protocol 2025-11-25. ACP session creation requires authentication.",
+    "protocols": [
+      "2025-11-25"
+    ],
+    "discovery": true,
+    "tool_responses": 0,
+    "removal": "restored"
+  }
+]

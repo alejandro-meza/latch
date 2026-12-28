@@ -1,0 +1,82 @@
+[
+  {
+    "harness": "claude",
+    "skill": ".claude/skills/latch-agent/SKILL.md",
+    "version": "2.1.348 (Claude Code)",
+    "help_exit": 0,
+    "version_exit": 0,
+    "discovery": "listed"
+  },
+  {
+    "harness": "codex",
+    "skill": ".agents/skills/latch-agent/SKILL.md",
+    "version": "codex-cli 0.177.4",
+    "help_exit": 0,
+    "version_exit": 0,
+    "discovery": "listed"
+  },
+  {
+    "harness": "kimi",
+    "skill": ".kimi/skills/latch-agent/SKILL.md",
+    "version": "2.10.1",
+    "help_exit": 0,
+    "version_exit": 0,
+    "discovery": "authentication required"
+  },
+  {
+    "harness": "kilo",
+    "skill": ".agents/skills/latch-agent/SKILL.md",
+    "version": "7.8.40",
+    "help_exit": 0,
+    "version_exit": 0,
+    "discovery": "listed"
+  },
+  {
+    "harness": "opencode",
+    "skill": ".opencode/skills/latch-agent/SKILL.md",
+    "version": "opencode v2.4.5",
+    "help_exit": 0,
+    "version_exit": 0,
+    "discovery": "absent from list"
+  },
+  {
+    "harness": "cline",
+    "skill": ".cline/skills/latch-agent/SKILL.md",
+    "version": "3.0.76",
+    "help_exit": 0,
+    "version_exit": 0,
+    "discovery": "authentication required"
+  },
+  {
+    "harness": "goose",
+    "skill": ".agents/skills/latch-agent/SKILL.md",
+    "version": "1.62.0",
+    "help_exit": 0,
+    "version_exit": 0,
+    "discovery": "listed"
+  },
+  {
+    "harness": "pi",
+    "skill": ".agents/skills/latch-agent/SKILL.md",
+    "version": "1.10.0",
+    "help_exit": 0,
+    "version_exit": 0,
+    "discovery": "listed with --skill"
+  },
+  {
+    "harness": "lumo",
+    "skill": ".lumo/skills/latch-agent/SKILL.md",
+    "version": "lumo 0.6.4",
+    "help_exit": 0,
+    "version_exit": 0,
+    "discovery": "skill count 0 to 1"
+  },
+  {
+    "harness": "agy",
+    "skill": ".agents/skills/latch-agent/SKILL.md",
+    "version": "1.5.31",
+    "help_exit": 0,
+    "version_exit": 0,
+    "discovery": "authentication required"
+  }
+]

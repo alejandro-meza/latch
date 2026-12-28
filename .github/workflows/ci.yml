@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # Runs only on a public repository.
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -qy --no-install-recommends tmux python3-venv
+          rustup toolchain install stable --profile minimal --component rustfmt,clippy
+          rustup default stable
+          python3 -m venv .venv
+          .venv/bin/pip install pytest questionary
+      - name: Check the format and the lints
+        run: |
+          cargo fmt --manifest-path rust/Cargo.toml --check
+          cargo clippy --manifest-path rust/Cargo.toml --all-targets --locked -- -D warnings
+      - name: Unit tests
+        run: cargo test --manifest-path rust/Cargo.toml --locked
+      - name: Build
+        run: cargo build --manifest-path rust/Cargo.toml --locked --release
+      - name: Acceptance tests
+        run: .venv/bin/python -m pytest -q rust/acceptance
+      - name: Integration tests
+        run: .venv/bin/python -m pytest -q rust/pilot
+      - name: Packages
+        run: |
+          ./scripts/package-rust.sh
+          ./scripts/test-rust-packages.sh
+
+  minimum-rust:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check with the oldest supported Rust
+        run: |
+          version=$(sed -n 's/^rust-version = "\(.*\)"$/\1/p' rust/Cargo.toml)
+          rustup toolchain install "$version" --profile minimal
+          cargo "+$version" check --manifest-path rust/Cargo.toml --all-targets --locked

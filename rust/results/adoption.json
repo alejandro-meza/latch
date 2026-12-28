@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-16",
+  "platform": "linux-x86_64",
+  "archive_sha256": "6007bf977982768991967c46cca9dcd1f36e2f06c13da140f4123806da1125a1",
+  "scenario": "pty_challenge",
+  "model_selection": "configured",
+  "standalone": [
+    {
+      "harness": "claude",
+      "version": "2.1.348 (Claude Code)",
+      "mode": "print",
+      "outcome": "passed",
+      "exit_code": 0,
+      "successful_required_calls": 6,
+      "note": "supervisor_cleanup_error"
+    },
+    {
+      "harness": "codex",
+      "version": "codex-cli 0.177.4",
+      "mode": "workspace-write",
+      "outcome": "blocked",
+      "exit_code": 0,
+      "successful_required_calls": 0,
+      "note": "socket_unavailable"
+    },
+    {
+      "harness": "kimi",
+      "version": "2.10.1",
+      "mode": "print",
+      "outcome": "blocked",
+      "exit_code": 124,
+      "successful_required_calls": 0,
+      "note": "provider_write_error_then_timeout"
+    },
+    {
+      "harness": "kilo",
+      "version": "7.8.40",
+      "mode": "run",
+      "outcome": "passed",
+      "exit_code": 0,
+      "successful_required_calls": 6,
+      "note": null
+    },
+    {
+      "harness": "opencode",
+      "version": "opencode v2.4.5",
+      "mode": "standalone",
+      "outcome": "passed",
+      "exit_code": 0,
+      "successful_required_calls": 6,
+      "note": "scoped_shell_permissions"
+    },
+    {
+      "harness": "cline",
+      "version": "3.0.76",
+      "mode": "json",
+      "outcome": "partial",
+      "exit_code": 0,
+      "successful_required_calls": 6,
+      "note": "extra_text_in_final_answer"
+    },
+    {
+      "harness": "goose",
+      "version": "1.62.0",
+      "mode": "run",
+      "outcome": "passed",
+      "exit_code": 0,
+      "successful_required_calls": 6,
+      "note": null
+    },
+    {
+      "harness": "pi",
+      "version": "1.10.0",
+      "mode": "print",
+      "outcome": "passed",
+      "exit_code": 0,
+      "successful_required_calls": 6,
+      "note": "explicit_skill_directory"
+    },
+    {
+      "harness": "lumo",
+      "version": "lumo 0.6.4",
+      "mode": "interactive",
+      "outcome": "passed",
+      "exit_code": null,
+      "successful_required_calls": 6,
+      "note": "per_command_approvals"
+    },
+    {
+      "harness": "agy",
+      "version": "1.5.31",
+      "mode": "print",
+      "outcome": "passed",
+      "exit_code": 0,
+      "successful_required_calls": 6,
+      "note": "longer_deadline"
+    }
+  ],
+  "active_session": {
+    "harness": "codex",
+    "outcome": "passed",
+    "mode": "manual"
+  }
+}

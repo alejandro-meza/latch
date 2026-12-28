@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Builds
+build/
+dist/
+
+# Editors and operating system
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Working material that is not the project
+.local/
+/docs/
+
+# Secrets
+.env
+.env.*
+secrets/
+credentials/
+*.key
+*.pem

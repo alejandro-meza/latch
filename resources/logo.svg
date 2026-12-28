@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 20 456 52" width="456" height="52" role="img" aria-label="latch">
+<title>latch</title>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="394" y2="197">
+<stop offset="0" stop-color="#ea580c"/><stop offset=".5" stop-color="#b3497c"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient></defs>
+<path fill="url(#g)" d="M96 21h84v3h-84zM192 21h84v3h-84zM288 21h84v3h-84zM384 21h12v3h-12zM456 21h12v3h-12zM17 24h3v24h-3zM101 24h3v24h-3zM104 45h69v3h-69zM173 24h3v24h-3zM233 24h3v24h-3zM293 24h3v24h-3zM389 24h3v24h-3zM392 45h69v3h-69zM461 24h3v24h-3zM17 48h3v24h-3zM20 69h64v3h-64zM101 48h3v24h-3zM173 48h3v24h-3zM233 48h3v24h-3zM293 48h3v24h-3zM296 69h64v3h-64zM389 48h3v24h-3zM461 48h3v24h-3z"/>
+</svg>

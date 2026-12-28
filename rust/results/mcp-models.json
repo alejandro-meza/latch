@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-16",
+  "package": "latch-rs-v0.3.0-x86_64-unknown-linux-gnu-static",
+  "binary_sha256": "199ba4af6d35e86de661ffbaae3f3055ee7eae059fbd0854e7d93323c8cf576f",
+  "scope": "One successful live model trial per host after adjustments. See MCP_MODELS.md for prior failures and permissions.",
+  "runs": [
+    {
+      "host": "claude",
+      "version": "2.1.348 (Claude Code)",
+      "mode": "cli",
+      "kimi_refresh": false,
+      "connected": true,
+      "calls": 8,
+      "result": "passed",
+      "seconds": 10.7
+    },
+    {
+      "host": "codex",
+      "version": "codex-cli 0.177.4",
+      "mode": "cli",
+      "kimi_refresh": false,
+      "connected": true,
+      "calls": 8,
+      "result": "passed",
+      "seconds": 33.6
+    },
+    {
+      "host": "kimi",
+      "version": "2.10.1",
+      "mode": "cli",
+      "kimi_refresh": true,
+      "connected": true,
+      "calls": 8,
+      "result": "passed",
+      "seconds": 23.1
+    },
+    {
+      "host": "kilo",
+      "version": "7.8.40",
+      "mode": "cli",
+      "kimi_refresh": false,
+      "connected": true,
+      "calls": 8,
+      "result": "passed",
+      "seconds": 14.0
+    },
+    {
+      "host": "opencode",
+      "version": "opencode v2.4.5",
+      "mode": "cli",
+      "kimi_refresh": false,
+      "connected": true,
+      "calls": 8,
+      "result": "passed",
+      "seconds": 10.9
+    },
+    {
+      "host": "cline",
+      "version": "3.0.76",
+      "mode": "acp",
+      "kimi_refresh": false,
+      "connected": true,
+      "calls": 8,
+      "result": "passed",
+      "seconds": 13.1
+    },
+    {
+      "host": "goose",
+      "version": "1.62.0",
+      "mode": "cli",
+      "kimi_refresh": false,
+      "connected": true,
+      "calls": 8,
+      "result": "passed",
+      "seconds": 12.1
+    },
+    {
+      "host": "pi",
+      "version": "Pi 1.10.0",
+      "mode": "cli",
+      "kimi_refresh": false,
+      "connected": true,
+      "calls": 8,
+      "result": "passed",
+      "seconds": 7.2
+    },
+    {
+      "host": "lumo",
+      "version": "lumo 0.6.4",
+      "mode": "cli",
+      "kimi_refresh": false,
+      "connected": true,
+      "calls": 8,
+      "result": "passed",
+      "seconds": 10.1
+    },
+    {
+      "host": "agy",
+      "version": "agy 1.5.31",
+      "mode": "cli",
+      "kimi_refresh": false,
+      "connected": true,
+      "calls": 8,
+      "result": "passed",
+      "seconds": 82.4
+    }
+  ]
+}

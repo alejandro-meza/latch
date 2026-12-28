@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-16",
+  "platform": "linux-x86_64",
+  "archive_sha256": "6007bf977982768991967c46cca9dcd1f36e2f06c13da140f4123806da1125a1",
+  "baseline": "adoption.json",
+  "model_selection": "configured",
+  "scenario": "pty_challenge",
+  "observations": [
+    {
+      "harness": "kimi",
+      "version": "2.10.1",
+      "mode": "plain_text",
+      "outcome": "partial",
+      "successful_required_calls": 6,
+      "reason": "extra_cli_output"
+    },
+    {
+      "harness": "kimi",
+      "version": "2.10.1",
+      "mode": "stream_json",
+      "outcome": "passed",
+      "successful_required_calls": 6,
+      "repeat_seconds": 27.8
+    },
+    {
+      "harness": "cline",
+      "version": "3.0.76",
+      "mode": "json",
+      "outcome": "passed",
+      "successful_required_calls": 6,
+      "seconds": 12.94
+    },
+    {
+      "harness": "cline",
+      "version": "3.0.76",
+      "mode": "json_launcher",
+      "outcome": "incomplete",
+      "successful_required_calls": 1,
+      "reason": "deadline_after_doctor"
+    },
+    {
+      "harness": "cline",
+      "version": "3.0.76",
+      "mode": "json_launcher",
+      "outcome": "passed",
+      "successful_required_calls": 6,
+      "seconds": 14.9
+    },
+    {
+      "harness": "codex",
+      "version": "codex-cli 0.177.4",
+      "mode": "workspace_write_shell",
+      "outcome": "blocked",
+      "successful_required_calls": 0,
+      "reason": "unix_connect_eperm",
+      "controls": "passed_before_and_after"
+    },
+    {
+      "harness": "codex",
+      "version": "codex-cli 0.177.4",
+      "mode": "exec_mcp",
+      "outcome": "blocked",
+      "successful_required_calls": 0,
+      "reason": "interactive_approval_unavailable"
+    },
+    {
+      "harness": "codex",
+      "version": "codex-cli 0.177.4",
+      "mode": "app_server_mcp",
+      "outcome": "passed",
+      "successful_required_calls": 6,
+      "individual_approvals": 6,
+      "sandbox": "workspace-write",
+      "scope": "fixed_pty_challenge"
+    }
+  ]
+}

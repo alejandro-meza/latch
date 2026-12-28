@@ -1,0 +1,197 @@
+[
+  {
+    "name": "plain text, tabs and line ends",
+    "raw": "a\tb\r\nc\nd",
+    "clean": "a\tb\r\nc\nd"
+  },
+  {
+    "name": "colors",
+    "raw": "\u001b[1;32mgreen\u001b[0m \u001b[38;5;208morange\u001b[m \u001b[38:2::1:2:3mrgb\u001b[0m",
+    "clean": "green orange rgb"
+  },
+  {
+    "name": "private CSI modes",
+    "raw": "\u001b[?2004h\u001b[?25l\u001b[>4;1m\u001b[=5uhidden\u001b[?25h",
+    "clean": "hidden"
+  },
+  {
+    "name": "CSI with intermediates",
+    "raw": "\u001b[2 qcursor\u001b[!p reset\u001b[?1$p",
+    "clean": "cursor reset"
+  },
+  {
+    "name": "modern Python prompt",
+    "raw": "\u001b[?2004h\u001b[?1h\u001b=\u001b[?25l>>> \u001b[?12l\u001b[?25h",
+    "clean": ">>> "
+  },
+  {
+    "name": "Python reply",
+    "raw": "\u001b[1@p\u001b[1@r\u001b[14D\n\r\u001b[?2004l\u001b[?1l\u001b>42\r\n",
+    "clean": "pr\n\r42\r\n"
+  },
+  {
+    "name": "keypad and cursor escapes",
+    "raw": "\u001b7a\u001b8b\u001b=c\u001b>d\u001bMe\u001bDf\u001bEg\u001bHh\u001bci",
+    "clean": "abcdefghi"
+  },
+  {
+    "name": "character sets",
+    "raw": "\u001b(B\u001b)0\u001b*A\u001b+B\u001b-A\u001b.A\u001b/Atext\u001b%G\u001b#8\u001b F\u001b(%5",
+    "clean": "text"
+  },
+  {
+    "name": "locking and single shifts",
+    "raw": "\u001bnA\u001boB\u001b|C\u001b}D\u001b~E\u001bNF\u001bOG",
+    "clean": "ABCDEFG"
+  },
+  {
+    "name": "OSC title with BEL",
+    "raw": "\u001b]0;user@host: ~/dir\u0007$ ",
+    "clean": "$ "
+  },
+  {
+    "name": "OSC title with ST",
+    "raw": "\u001b]2;title\u001b\\$ ",
+    "clean": "$ "
+  },
+  {
+    "name": "OSC hyperlink with ST",
+    "raw": "see \u001b]8;;https://example.com/a?b=c\u001b\\link\u001b]8;;\u001b\\.",
+    "clean": "see link."
+  },
+  {
+    "name": "OSC hyperlink with BEL",
+    "raw": "see \u001b]8;id=1;https://example.com\u0007link\u001b]8;;\u0007.",
+    "clean": "see link."
+  },
+  {
+    "name": "OSC with Unicode",
+    "raw": "\u001b]0;\u00f1 \u2713 \ud83d\ude00\u0007\u00e9\u4e2d\ud83d\ude00",
+    "clean": "\u00e9\u4e2d\ud83d\ude00"
+  },
+  {
+    "name": "DCS, SOS, PM and APC",
+    "raw": "a\u001bP1$r0m\u001b\\b\u001bXnote\u001b\\c\u001b^note\u001b\\d\u001b_Gi=1;AAAA\u001b\\e\u001bPq\u0007f",
+    "clean": "abcdef"
+  },
+  {
+    "name": "DCS across lines",
+    "raw": "a\u001bPq#0;2;0\r\n!10~-\r\n\u001b\\b",
+    "clean": "ab"
+  },
+  {
+    "name": "tmux passthrough",
+    "raw": "a\u001bPtmux;\u001b\u001b]0;title\u0007\u001b\\b",
+    "clean": "ab"
+  },
+  {
+    "name": "unterminated OSC",
+    "raw": "before\r\n\u001b]0;title\r\nline one\r\nline two",
+    "clean": "before\r\n\r\nline one\r\nline two"
+  },
+  {
+    "name": "unterminated OSC before a BEL",
+    "raw": "\u001b]0;title\nline one\nding\u0007\n",
+    "clean": "\nline one\nding\u0007\n"
+  },
+  {
+    "name": "unterminated OSC before another sequence",
+    "raw": "\u001b]0;title\u001b[32mgreen\u001b[0m\nnext",
+    "clean": "green\nnext"
+  },
+  {
+    "name": "unterminated DCS",
+    "raw": "\u001bP1$r\nline one\n\u001b]0;title\u001b\\line two",
+    "clean": "\nline one\nline two"
+  },
+  {
+    "name": "canceled OSC",
+    "raw": "\u001b]0;title\u0018text",
+    "clean": "\u0018text"
+  },
+  {
+    "name": "cut CSI",
+    "raw": ">>> \u001b[?12",
+    "clean": ">>> "
+  },
+  {
+    "name": "cut OSC",
+    "raw": ">>> \u001b]0;tit",
+    "clean": ">>> "
+  },
+  {
+    "name": "cut character set",
+    "raw": ">>> \u001b(",
+    "clean": ">>> "
+  },
+  {
+    "name": "cut escape",
+    "raw": ">>> \u001b",
+    "clean": ">>> "
+  },
+  {
+    "name": "cut string terminator",
+    "raw": ">>> \u001b]0;title\u001b",
+    "clean": ">>> "
+  },
+  {
+    "name": "CSI interrupted by a line end",
+    "raw": "\u001b[31\ntext",
+    "clean": "\ntext"
+  },
+  {
+    "name": "CSI interrupted by Unicode",
+    "raw": "\u001b[31\u00e9",
+    "clean": "\u00e9"
+  },
+  {
+    "name": "escape before Unicode",
+    "raw": "\u001b\u00e9",
+    "clean": "\u00e9"
+  },
+  {
+    "name": "repeated escapes",
+    "raw": "\u001b\u001b\u001b[31mred",
+    "clean": "red"
+  },
+  {
+    "name": "orphan terminator",
+    "raw": "a\u001b\\b",
+    "clean": "ab"
+  },
+  {
+    "name": "C1 CSI including a partial sequence",
+    "raw": "a\u009b1;32mb\u009b2 qc\u009b?25",
+    "clean": "abc"
+  },
+  {
+    "name": "C1 OSC with BEL, C1 ST and ESC ST",
+    "raw": "a\u009d0;title\u0007b\u009d0;title\u009cc\u009d0;title\u001b\\d",
+    "clean": "abcd"
+  },
+  {
+    "name": "C1 DCS, SOS, PM and APC",
+    "raw": "a\u0090q#0\r\n!10~-\u009cb\u0098note\u001b\\c\u009enote\u009cd\u009fGi=1;AAAA\u009ce",
+    "clean": "abcde"
+  },
+  {
+    "name": "C1 ST also closes ESC strings",
+    "raw": "a\u001b]0;title\u009cb\u001bPnote\nmore\u009cc",
+    "clean": "abc"
+  },
+  {
+    "name": "Unterminated C1 strings preserve later lines",
+    "raw": "a\u0090note\nb\u009d0;title\nc",
+    "clean": "a\nb\nc"
+  },
+  {
+    "name": "C1 introducer interrupts a string",
+    "raw": "a\u001b]0;title\u009b32mb\u009d0;title\u001b[0mc",
+    "clean": "abc"
+  },
+  {
+    "name": "Other C1 controls and orphan C1 ST",
+    "raw": "a\u0080b\u0085c\u008ed\u008fe\u009cf",
+    "clean": "abcdef"
+  }
+]
